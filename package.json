@@ -1,6 +1,6 @@
 {
   "name": "squeezeit",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Smart image compression for JavaScript: hit an exact file size in JPEG, WebP, AVIF or JPEG XL, with SSIM quality scores and focus areas.",
   "keywords": [
     "image",

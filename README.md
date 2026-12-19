@@ -176,7 +176,7 @@ Node.js isn't supported yet, because it has no `OffscreenCanvas`.
 
 ## Licence
 
-MIT © Artur Putyato. Made for [SqueezeIt](https://squeezeit.app).
+MIT © SqueezeIt. Made for [SqueezeIt](https://squeezeit.app).
 
 ## Development
 
